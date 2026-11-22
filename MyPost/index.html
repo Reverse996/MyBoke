@@ -1,0 +1,45 @@
+<!--.html叫做Boke.html，导致挑错频繁报错，发现了，老了-->
+<!DOCTYPE html>
+<html lang="zh-CN">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>我的个人博客</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+    <header>
+        <a href="index.html" class="site-title">我的博客</a> <!--原来的href="/",没有部署的时候，会跳到C盘报错-->
+        <p class="site-desc">记录思考、阅读与代码。</p>
+    </header>
+
+    <main>
+        <ul class="post-list">
+
+            <!-- 文章 2 -->
+            <li class="post-item">
+                <h2 class="post-title"><a href="posts/0002post.html">优绩主义的现象与反思</a></h2>
+                <div class="post-meta">2026年11月22日</div>
+                <p class="post-excerpt">从中学时期以来，教育理念的引导从来都是你要优秀，当了前十，不够，当了前五，不够，你要当第一。优绩的错误本质……</p>
+            </li>
+
+            <!-- 文章 1 -->
+            <li class="post-item">
+                <h2 class="post-title"><a href="posts/0001post.html">为什么我开始写博客</a></h2>
+                <div class="post-meta">2026年5月20日</div>
+                <p class="post-excerpt">写博客不是为了获取流量，而是为了梳理自己的想法。当你试图把一个概念解释清楚时，你才真正理解了它……</p>
+            </li>
+
+        </ul>
+    </main>
+
+    <footer>
+        &copy; 2026 我的博客. All rights reserved.
+    </footer>
+
+</body>
+
+</html>
